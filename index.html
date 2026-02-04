@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gadies Athaya Adzania | Personal Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  background-color: #ffffff;
+  color: #2c3e50;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(120deg, #ffffff, #fff7cc);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+header img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 5px solid white;
+  margin-bottom: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+header h1 {
+  margin: 10px 0 5px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+header p {
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+/* MAIN */
+main {
+  max-width: 900px;
+  margin: -40px auto 0;
+  padding: 0 20px 40px;
+}
+
+/* CARD */
+.card {
+  background-color: #fffbe6;
+  border-radius: 22px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 12px 30px rgba(255, 215, 100, 0.18);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #f4c430;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* ABOUT */
+.about p {
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* INFO */
+.info-list {
+  list-style: none;
+  padding: 0;
+  font-size: 14px;
+}
+
+.info-list li {
+  margin-bottom: 8px;
+}
+
+/* SKILLS */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill {
+  background-color: #fff1a8;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: transform 0.2s;
+}
+
+.skill:hover {
+  transform: scale(1.05);
+}
+
+/* PROJECTS */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.project {
+  background-color: #fff6bf;
+  border-radius: 18px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+}
+
+.project h3 {
+  margin-top: 0;
+  color: #e6b800;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.project p {
+  font-size: 13px;
+  color: #444;
+}
+
+.project button {
+  margin-top: 10px;
+  background-color: #f4c430;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.project button:hover {
+  background-color: #e6b800;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+  padding: 20px 0;
+  background-color: #fffbe6;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="foto1.jpg" alt="Portrait of Gadies Athaya Adzania">
+  <h1>Gadies Athaya Adzania</h1>
+  <p>Student | UI/UX Design Enthusiast</p>
+</header>
+
+<main>
+
+<div class="card about">
+  <h2>About Me</h2>
+  <p>
+    I am a student with a strong interest in UI/UX design and website development.
+    I enjoy designing simple, clean, and visually pleasing interfaces that are easy to use.
+    Through continuous learning and practice, I aim to improve my skills and create better
+    digital experiences.
+  </p>
+</div>
+
+<div class="card">
+  <h2>Personal Information</h2>
+  <ul class="info-list">
+    <li><strong>Full Name:</strong> Gadies Athaya Adzania</li>
+    <li><strong>Date of Birth:</strong> 11 July 2008</li>
+    <li><strong>Gender:</strong> Female</li>
+    <li><strong>Status:</strong> Student</li>
+    <li><strong>Focus:</strong> UI/UX Design & Web Development</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span class="skill">HTML</span>
+    <span class="skill">CSS</span>
+    <span class="skill">JavaScript</span>
+    <span class="skill">UI Design</span>
+    <span class="skill">UX Basics</span>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="project">
+      <h3>School Profile Website</h3>
+      <p>
+        A simple website created to present school information using HTML and CSS.
+      </p>
+      <button onclick="showProject('School Profile Website')">View Details</button>
+    </div>
+
+    <div class="project">
+      <h3>Product Landing Page</h3>
+      <p>
+        A clean landing page design focusing on layout and visual hierarchy.
+      </p>
+      <button onclick="showProject('Product Landing Page')">View Details</button>
+    </div>
+
+    <div class="project">
+      <h3>To-Do List Web App</h3>
+      <p>
+        A basic task management application built with JavaScript.
+      </p>
+      <button onclick="showProject('To-Do List Web App')">View Details</button>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Contact</h2>
+  <p>Email: gadiesathaya11@gmail.com</p>
+  <p>Instagram: @gadiesa.a</p>
+</div>
+
+</main>
+
+<footer>
+  <p>© 2026 Gadies Athaya Adzania. All rights reserved.</p>
+</footer>
+
+<script>
+function showProject(project) {
+  alert("You selected: " + project);
+}
+</script>
+
+</body>
+</html>
